@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,demosalesmanager,crmsfa,success
+Invalid login,abcxyz@xyz.com,abcxyx,failure

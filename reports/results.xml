@@ -1,0 +1,181 @@
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="3" time="51.354732000000006">
+<testsuite name="web\leaftaps_crm.spec.ts" timestamp="2027-01-01T15:57:43.063Z" hostname="chromium" tests="10" failures="0" skipped="0" time="171.165" errors="3">
+<testcase name="Valid Leaftaps CRM login @master @sanity @regression @web" classname="web\leaftaps_crm.spec.ts" time="30.538">
+<system-out>
+<![CDATA[Leaftaps valid login flow completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid Leaftaps CRM login @master @regression @web" classname="web\leaftaps_crm.spec.ts" time="12.245">
+<system-out>
+<![CDATA[Leaftaps invalid login flow completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Leaftaps CRM logout expires the session @master @sanity @regression @web" classname="web\leaftaps_crm.spec.ts" time="31.888">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [chromium] › web\leaftaps_crm.spec.ts:97:1 › Leaftaps CRM logout expires the session @master @sanity @regression @web 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.goto: net::ERR_ABORTED at https://leaftaps.com/crmsfa/control/main
+    Call log:
+      - navigating to "https://leaftaps.com/crmsfa/control/main", waiting until "load"
+
+
+       at ..\pages\HomePage.ts:101
+
+       99 |       this.page.url(),
+      100 |     ).toString();
+    > 101 |     await this.page.goto(protectedUrl);
+          |                     ^
+      102 |   }
+      103 |
+      104 |   /**
+        at HomePage.navigateToProtectedCrm (D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\pages\HomePage.ts:101:21)
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:116:20
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:115:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-leaftaps_crm-Leaftaps--0203d-aster-sanity-regression-web-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Create a CRM lead with unique details @master @regression @web" classname="web\leaftaps_crm.spec.ts" time="33.947">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [chromium] › web\leaftaps_crm.spec.ts:126:1 › Create a CRM lead with unique details @master @regression @web › 1) Authenticate and navigate to Leads 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.waitFor: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('link', { name: 'Create Lead', exact: true }) to be visible
+
+
+       at ..\pages\LeadsPage.ts:69
+
+      67 |
+      68 |     await this.leadsLink.click();
+    > 69 |     await this.createLeadLink.waitFor({ state: "visible" });
+         |                               ^
+      70 |   }
+      71 |
+      72 |   /**
+        at LeadsPage.openLeads (D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\pages\LeadsPage.ts:69:31)
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:137:5
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:133:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-leaftaps_crm-Create-a--11ef2-tails-master-regression-web-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Search for a CRM lead by full and partial name @master @regression @web" classname="web\leaftaps_crm.spec.ts" time="30.571">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  [chromium] › web\leaftaps_crm.spec.ts:153:1 › Search for a CRM lead by full and partial name @master @regression @web › 1) Authenticate and create this test's lead 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.waitFor: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('link', { name: 'Leads', exact: true }) to be visible
+
+
+       at ..\pages\HomePage.ts:57
+
+      55 |   async openCrmWorkspace(): Promise<void> {
+      56 |     await this.crmWorkspaceLink.click();
+    > 57 |     await this.moduleLinks[0].waitFor({ state: "visible" });
+         |                               ^
+      58 |   }
+      59 |
+      60 |   /**
+        at HomePage.openCrmWorkspace (D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\pages\HomePage.ts:57:31)
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:163:5
+        at D:\PlayWright_Video\PlayWright_SS\PlayWright_TypeScript\OpenCart_Playwright\tests\web\leaftaps_crm.spec.ts:160:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-leaftaps_crm-Search-fo-70abd--name-master-regression-web-chromium\error-context.md
+]]>
+</error>
+</testcase>
+<testcase name="Valid login external data row 1 @master @datadriven @web" classname="web\leaftaps_crm.spec.ts" time="12.628">
+<system-out>
+<![CDATA[Leaftaps data-driven login row 1 completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login external data row 2 @master @datadriven @web" classname="web\leaftaps_crm.spec.ts" time="4.794">
+<system-out>
+<![CDATA[Leaftaps data-driven login row 2 completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login external data row 3 @master @datadriven @web" classname="web\leaftaps_crm.spec.ts" time="4.618">
+<system-out>
+<![CDATA[Leaftaps data-driven login row 3 completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login external data row 4 @master @datadriven @web" classname="web\leaftaps_crm.spec.ts" time="5.223">
+<system-out>
+<![CDATA[Leaftaps data-driven login row 4 completed.
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid login external data row 5 @master @datadriven @web" classname="web\leaftaps_crm.spec.ts" time="4.713">
+<system-out>
+<![CDATA[Leaftaps data-driven login row 5 completed.
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
